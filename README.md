@@ -14,19 +14,13 @@
   <tr>
     <td><a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img alt="HTML" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"></a></td>
     <td><a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img alt="CSS" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"></a></td>
-    <td><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img alt="JavaScript" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"></a></td>
     <td><a href="https://www.typescriptlang.org/"><img alt="TypeScript" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg"></a></td>
-    <td><a href="https://react.dev/"><img alt="React" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg"></a></td>
-    <td><a href="https://tailwindcss.com/"><img alt="Tailwind CSS" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/tailwindcss/tailwindcss-original.svg"></a></td>
     <td><a href="https://nodejs.org/"><img alt="Node.js" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg"></a></td>
     <td><a href="https://www.python.org/"><img alt="Python" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"></a></td>
     <td><a href="https://pandas.pydata.org/"><img alt="Pandas" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg"></a></td>
   </tr>
   <tr>
-    <td><a href="https://n8n.io/"><img alt="n8n" height="50" width="50" src="https://cdn.simpleicons.org/n8n/EA4B71"></a></td>
-    <td><a href="https://www.postgresql.org/"><img alt="PostgreSQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg"></a></td>
     <td><a href="https://supabase.com/"><img alt="Supabase" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/supabase/supabase-original.svg"></a></td>
-    <td><a href="https://mariadb.org/"><img alt="MariaDB" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mariadb/mariadb-original.svg"></a></td>
     <td><a href="https://www.mysql.com/"><img alt="MySQL" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg"></a></td>
     <td><a href="https://www.docker.com/"><img alt="Docker" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-plain.svg"></a></td>
     <td><a href="https://www.linux.org/"><img alt="Linux" height="50" width="50" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg"></a></td>
